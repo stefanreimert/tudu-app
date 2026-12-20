@@ -1,25 +1,25 @@
-/* Kleuren en letters uit de app Tudu (TuduTheme): iris-accent, iris-gezweemd canvas,
-   New York-serif op de koppen. Geen webfonts nodig: ui-serif is New York op Apple-apparaten. */
+/* Kleuren en letters uit de app Tudu (TuduTheme, huisstijl "Simpel"): één rustige
+   achtergrond, één groene accentkleur en het systeemlettertype. */
 :root {
   color-scheme: light dark;
-  --ink: #1C1B22;
-  --body: #4A4858;
-  --muted: #5C5A6B;
-  --canvas: #F4F4FA;
-  --surface: #FFFFFF;
-  --line: #DCDBE6;
-  --link: #5A4BF0;
+  --ink: #17201C;
+  --body: #17201C;
+  --muted: #5C6963;
+  --canvas: #FFFFFF;
+  --surface: #EEF3F0;
+  --line: #E6EBE8;
+  --link: #0F7A55;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --ink: #F2F1F7;
-    --body: #C9C7D6;
-    --muted: #A4A2B3;
-    --canvas: #16151F;
-    --surface: #201F2B;
-    --line: #34323F;
-    --link: #8C7CFF;
+    --ink: #EDF2EF;
+    --body: #EDF2EF;
+    --muted: #A3AFA9;
+    --canvas: #111614;
+    --surface: #1E2723;
+    --line: #2B3430;
+    --link: #55CB9D;
   }
 }
 
@@ -42,7 +42,6 @@ main {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  font-family: ui-serif, "New York", Georgia, serif;
   font-weight: 700;
   font-size: 1.6rem;
   color: var(--ink);
@@ -53,11 +52,9 @@ main {
   width: 2.5rem;
   height: 2.5rem;
   border-radius: 22.5%;
-  box-shadow: 0 0 0 1px var(--line);
 }
 
 h1, h2, h3 {
-  font-family: ui-serif, "New York", Georgia, serif;
   font-weight: 700;
   color: var(--ink);
   letter-spacing: -0.01em;
@@ -77,8 +74,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-ra
 
 .card {
   background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 14px;
   padding: 1.25rem 1.4rem;
   margin: 2rem 0;
 }
